@@ -12,3 +12,7 @@ Guías, comparativas y noticias de impresión 3D en español, para España y Lat
 - **Noticias** del sector y documentación de soporte en español.
 
 Los datos técnicos proceden de fuentes oficiales de los fabricantes.
+
+## Recursos abiertos
+
+- [checklists-impresion-3d](https://github.com/Expertos3D/checklists-impresion-3d): orden de calibración FDM y tabla de diagnóstico de fallos (CC BY 4.0).
